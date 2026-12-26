@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cengizcaglar973-sys.github.io/Bizim-Eczanesi/sitemap.xml
